@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Greeting App</title>
+</head>
+<body>
+    <h1>Greeting App</h1>
+    <p>Enter your name:</p>
+    <input type="text" id="nameInput" placeholder="Your name">
+    <button onclick="greet()">Say Hello</button>
+    <p id="greetingMessage"></p>
+
+    <script>
+        function greet() {
+            const name = document.getElementById('nameInput').value;
+            const message = name ? `Hello, ${name}! Welcome to the site.` : "Please enter your name.";
+            document.getElementById('greetingMessage').innerText = message;
+        }
+    </script>
+</body>
+</html>

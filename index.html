@@ -1,21 +1,36 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Simple Greeting App</title>
+    <title>My Simple App Page</title>
 </head>
 <body>
-    <h1>Greeting App</h1>
-    <p>Enter your name:</p>
-    <input type="text" id="nameInput" placeholder="Your name">
-    <button onclick="greet()">Say Hello</button>
-    <p id="greetingMessage"></p>
+    <header>
+        <h1>Welcome to My App</h1>
+        <p>A simple site made using only HTML</p>
+    </header>
 
-    <script>
-        function greet() {
-            const name = document.getElementById('nameInput').value;
-            const message = name ? `Hello, ${name}! Welcome to the site.` : "Please enter your name.";
-            document.getElementById('greetingMessage').innerText = message;
-        }
-    </script>
+    <section>
+        <h2>About This App</h2>
+        <p>This app demonstrates how you can build a clean page using just HTML.</p>
+    </section>
+
+    <section>
+        <h2>Features</h2>
+        <ul>
+            <li>Clean structure</li>
+            <li>No CSS or JavaScript</li>
+            <li>Fast and lightweight</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+        <p>Email: example@app.com</p>
+        <p>Phone: +123-456-7890</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 My Simple App</p>
+    </footer>
 </body>
 </html>
